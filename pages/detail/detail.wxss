@@ -1,0 +1,155 @@
+.page-detail {
+  min-height: 100vh;
+  background: var(--color-bg);
+}
+
+/* 顶部区域 */
+.detail-header {
+  background: var(--color-primary);
+  padding: 40rpx var(--spacing-lg) 48rpx;
+}
+
+.detail-header__company {
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 8rpx;
+}
+
+.detail-header__position {
+  font-size: 28rpx;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 20rpx;
+}
+
+.detail-header__tags {
+  display: flex;
+  gap: 12rpx;
+}
+
+.detail-header__tags .tag {
+  background: rgba(255, 255, 255, 0.2);
+  color: #FFFFFF;
+}
+
+/* 信息卡片 */
+.detail-info {
+  margin: -20rpx var(--spacing-md) var(--spacing-md);
+  padding: var(--spacing-lg);
+  position: relative;
+  z-index: 1;
+}
+
+.detail-info__row {
+  display: flex;
+}
+
+.detail-info__row + .detail-info__row {
+  margin-top: 28rpx;
+  padding-top: 28rpx;
+  border-top: 1rpx solid var(--color-divider);
+}
+
+.detail-info__item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.detail-info__label {
+  font-size: 24rpx;
+  color: var(--color-text-hint);
+  margin-bottom: 6rpx;
+}
+
+.detail-info__value {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.detail-info__value--salary {
+  color: var(--color-primary);
+}
+
+/* 详情区块 */
+.detail-section {
+  margin: 0 var(--spacing-md) var(--spacing-md);
+  padding: var(--spacing-lg);
+}
+
+.detail-section__title {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 16rpx;
+  padding-left: 16rpx;
+  border-left: 6rpx solid var(--color-primary);
+}
+
+.detail-section__content {
+  font-size: 28rpx;
+  color: var(--color-text-secondary);
+  line-height: 1.8;
+}
+
+.detail-section__link {
+  font-size: 26rpx;
+  color: var(--color-primary);
+  word-break: break-all;
+  line-height: 1.8;
+}
+
+/* 底部操作栏 */
+.detail-actions {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--color-card);
+  padding: 16rpx var(--spacing-md);
+  padding-bottom: calc(16rpx + env(safe-area-inset-bottom));
+  box-shadow: 0 -2rpx 16rpx rgba(0, 0, 0, 0.05);
+  z-index: 100;
+}
+
+.detail-actions__inner {
+  display: flex;
+  gap: 20rpx;
+}
+
+.detail-actions__btn {
+  flex: 1;
+  height: 88rpx;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30rpx;
+  font-weight: 600;
+  border: none;
+  margin: 0;
+  padding: 0;
+  line-height: 88rpx;
+}
+
+.detail-actions__btn::after {
+  border: none;
+}
+
+.detail-actions__btn--fav {
+  background: var(--color-bg);
+  color: var(--color-text-secondary);
+  flex: 0.8;
+}
+
+.detail-actions__btn--fav-active {
+  background: var(--color-accent-light);
+  color: var(--color-accent);
+}
+
+.detail-actions__btn--copy {
+  background: var(--color-primary);
+  color: #FFFFFF;
+  flex: 1.2;
+}

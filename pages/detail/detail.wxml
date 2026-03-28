@@ -1,0 +1,62 @@
+<view class="page-detail" wx:if="{{job}}">
+  <!-- 顶部信息 -->
+  <view class="detail-header">
+    <view class="detail-header__company">{{job.company}}</view>
+    <view class="detail-header__position">{{job.position}}</view>
+    <view class="detail-header__tags">
+      <text class="tag {{categoryClass}}">{{job.category}}</text>
+      <text class="tag {{recruitTypeClass}}">{{job.recruitType}}</text>
+    </view>
+  </view>
+
+  <!-- 核心信息卡片 -->
+  <view class="detail-info card">
+    <view class="detail-info__row">
+      <view class="detail-info__item">
+        <text class="detail-info__label">薪资</text>
+        <text class="detail-info__value detail-info__value--salary">{{job.salary || '面议'}}</text>
+      </view>
+      <view class="detail-info__item">
+        <text class="detail-info__label">地点</text>
+        <text class="detail-info__value">{{job.location}}</text>
+      </view>
+    </view>
+    <view class="detail-info__row">
+      <view class="detail-info__item">
+        <text class="detail-info__label">学历</text>
+        <text class="detail-info__value">{{job.education || '不限'}}</text>
+      </view>
+      <view class="detail-info__item">
+        <text class="detail-info__label">截止日期</text>
+        <text class="detail-info__value {{isExpired ? 'text-accent' : ''}}">{{job.deadline || '暂无'}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 备注信息 -->
+  <view class="detail-section card" wx:if="{{job.remark}}">
+    <view class="detail-section__title">备注说明</view>
+    <view class="detail-section__content">{{job.remark}}</view>
+  </view>
+
+  <!-- 投递链接 -->
+  <view class="detail-section card" wx:if="{{job.applyLink}}">
+    <view class="detail-section__title">投递链接</view>
+    <view class="detail-section__link">{{job.applyLink}}</view>
+  </view>
+
+  <!-- 底部操作栏 -->
+  <view class="detail-actions">
+    <view class="detail-actions__inner">
+      <button class="detail-actions__btn detail-actions__btn--fav {{isFav ? 'detail-actions__btn--fav-active' : ''}}" bindtap="onToggleFav">
+        <text>{{isFav ? '★ 已收藏' : '☆ 收藏'}}</text>
+      </button>
+      <button class="detail-actions__btn detail-actions__btn--copy" bindtap="onCopyLink">
+        <text>复制投递链接</text>
+      </button>
+    </view>
+  </view>
+
+  <!-- 底部占位 -->
+  <view style="height: 140rpx;"></view>
+</view>

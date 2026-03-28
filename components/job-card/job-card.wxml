@@ -1,0 +1,27 @@
+<view class="job-card" hover-class="job-card--hover" bindtap="onTapCard">
+  <view class="job-card__header">
+    <view class="job-card__company ellipsis">{{job.company}}</view>
+    <view class="job-card__fav" catchtap="onTapFav">
+      <text wx:if="{{isFav}}" class="job-card__fav-icon job-card__fav-icon--active">★</text>
+      <text wx:else class="job-card__fav-icon">☆</text>
+    </view>
+  </view>
+
+  <view class="job-card__position ellipsis">{{job.position}}</view>
+
+  <view class="job-card__tags">
+    <text class="tag {{categoryClass}}">{{job.category}}</text>
+    <text class="tag {{recruitTypeClass}}">{{job.recruitType}}</text>
+    <text wx:if="{{job.education}}" class="tag tag-internet">{{job.education}}</text>
+  </view>
+
+  <view class="job-card__footer">
+    <view class="job-card__meta">
+      <text class="job-card__location">📍 {{job.location}}</text>
+      <text wx:if="{{job.salary}}" class="job-card__salary">{{job.salary}}</text>
+    </view>
+    <view class="job-card__deadline {{isExpired ? 'job-card__deadline--expired' : ''}}">
+      <text>截止 {{deadlineText}}</text>
+    </view>
+  </view>
+</view>

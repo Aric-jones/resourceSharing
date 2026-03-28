@@ -1,0 +1,88 @@
+.job-card {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: var(--spacing-lg);
+  margin-bottom: var(--spacing-md);
+  transition: transform 0.15s ease;
+}
+
+.job-card--hover {
+  transform: scale(0.98);
+  opacity: 0.92;
+}
+
+.job-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8rpx;
+}
+
+.job-card__company {
+  font-size: 30rpx;
+  font-weight: 700;
+  color: var(--color-text);
+  flex: 1;
+  min-width: 0;
+}
+
+.job-card__fav {
+  padding: 8rpx 12rpx;
+  margin-right: -12rpx;
+}
+
+.job-card__fav-icon {
+  font-size: 40rpx;
+  color: var(--color-text-hint);
+}
+
+.job-card__fav-icon--active {
+  color: var(--color-accent);
+}
+
+.job-card__position {
+  font-size: 26rpx;
+  color: var(--color-text-secondary);
+  margin-bottom: 16rpx;
+}
+
+.job-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10rpx;
+  margin-bottom: 18rpx;
+}
+
+.job-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.job-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+  font-size: 24rpx;
+  color: var(--color-text-hint);
+}
+
+.job-card__location {
+  font-size: 24rpx;
+}
+
+.job-card__salary {
+  font-size: 26rpx;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.job-card__deadline {
+  font-size: 22rpx;
+  color: var(--color-text-hint);
+}
+
+.job-card__deadline--expired {
+  color: var(--color-accent);
+}

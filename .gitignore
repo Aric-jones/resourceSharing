@@ -1,0 +1,21 @@
+# 微信开发者工具
+node_modules/
+miniprogram_npm/
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 临时文件
+*.log
+*.tmp
+*.pyc
+__pycache__/
+
+# 本地配置（包含个人appid等）
+project.private.config.json

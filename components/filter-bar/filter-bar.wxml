@@ -1,0 +1,11 @@
+<scroll-view class="filter-bar" scroll-x enable-flex enhanced show-scrollbar="{{false}}">
+  <view
+    wx:for="{{filters}}"
+    wx:key="value"
+    class="filter-bar__item {{active === item.value ? 'filter-bar__item--active' : ''}}"
+    bindtap="onTap"
+    data-value="{{item.value}}"
+  >
+    {{item.label}}
+  </view>
+</scroll-view>

@@ -1,0 +1,15 @@
+.page-favorite {
+  min-height: 100vh;
+  background: var(--color-bg);
+  padding-bottom: 32rpx;
+}
+
+.fav-header {
+  padding: var(--spacing-md) var(--spacing-md) var(--spacing-sm);
+  font-size: 24rpx;
+  color: var(--color-text-hint);
+}
+
+.fav-list {
+  padding: 0 var(--spacing-md);
+}

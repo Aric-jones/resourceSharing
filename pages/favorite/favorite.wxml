@@ -1,0 +1,21 @@
+<view class="page-favorite">
+  <view class="fav-header" wx:if="{{favJobs.length > 0}}">
+    <text>已收藏 <text class="text-primary text-bold">{{favJobs.length}}</text> 个职位</text>
+  </view>
+
+  <view class="fav-list" wx:if="{{favJobs.length > 0}}">
+    <job-card
+      wx:for="{{favJobs}}"
+      wx:key="id"
+      job="{{item}}"
+      bind:favchange="onFavChange"
+    />
+  </view>
+
+  <empty-state
+    wx:if="{{favJobs.length === 0}}"
+    icon="⭐"
+    title="还没有收藏"
+    subtitle="去首页看看有没有心仪的职位吧"
+  />
+</view>

@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "校招资源站",
+  "usingComponents": {
+    "job-card": "/components/job-card/job-card",
+    "filter-bar": "/components/filter-bar/filter-bar",
+    "empty-state": "/components/empty-state/empty-state"
+  }
+}

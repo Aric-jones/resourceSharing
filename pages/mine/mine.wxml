@@ -1,0 +1,59 @@
+<view class="page-mine">
+  <!-- 用户信息区 -->
+  <view class="mine-profile">
+    <view class="mine-profile__avatar">
+      <text class="mine-profile__avatar-text">👤</text>
+    </view>
+    <view class="mine-profile__info">
+      <view class="mine-profile__name">校招求职者</view>
+      <view class="mine-profile__desc">祝你拿到心仪的 Offer</view>
+    </view>
+  </view>
+
+  <!-- 数据统计 -->
+  <view class="mine-stats card">
+    <view class="mine-stats__item" bindtap="goToFavorite">
+      <view class="mine-stats__num text-primary">{{favCount}}</view>
+      <view class="mine-stats__label">已收藏</view>
+    </view>
+    <view class="mine-stats__divider"></view>
+    <view class="mine-stats__item">
+      <view class="mine-stats__num text-primary">{{totalJobs}}</view>
+      <view class="mine-stats__label">职位总数</view>
+    </view>
+    <view class="mine-stats__divider"></view>
+    <view class="mine-stats__item">
+      <view class="mine-stats__num text-accent">{{expiredJobs}}</view>
+      <view class="mine-stats__label">已截止</view>
+    </view>
+  </view>
+
+  <!-- 功能列表 -->
+  <view class="mine-menu card">
+    <view class="mine-menu__item" bindtap="goToFavorite">
+      <text class="mine-menu__icon">⭐</text>
+      <text class="mine-menu__text">我的收藏</text>
+      <text class="mine-menu__arrow">›</text>
+    </view>
+    <view class="mine-menu__item" bindtap="onFeedback">
+      <text class="mine-menu__icon">💬</text>
+      <text class="mine-menu__text">意见反馈</text>
+      <text class="mine-menu__arrow">›</text>
+    </view>
+    <view class="mine-menu__item" bindtap="onShare">
+      <text class="mine-menu__icon">📤</text>
+      <text class="mine-menu__text">分享给同学</text>
+      <text class="mine-menu__arrow">›</text>
+    </view>
+    <view class="mine-menu__item" bindtap="onAbout">
+      <text class="mine-menu__icon">ℹ️</text>
+      <text class="mine-menu__text">关于</text>
+      <text class="mine-menu__arrow">›</text>
+    </view>
+  </view>
+
+  <!-- 底部 -->
+  <view class="mine-footer">
+    <text>校招资源站 v1.0.0</text>
+  </view>
+</view>

@@ -1,0 +1,51 @@
+<view class="page-index">
+  <!-- 搜索栏 -->
+  <view class="search-bar">
+    <view class="search-bar__inner">
+      <text class="search-bar__icon">🔍</text>
+      <input
+        class="search-bar__input"
+        placeholder="搜索公司或岗位"
+        placeholder-class="search-bar__placeholder"
+        value="{{keyword}}"
+        bindinput="onSearchInput"
+        confirm-type="search"
+        bindconfirm="onSearchConfirm"
+      />
+      <text wx:if="{{keyword}}" class="search-bar__clear" bindtap="onClearSearch">✕</text>
+    </view>
+  </view>
+
+  <!-- 分类筛选 -->
+  <view class="filter-section">
+    <filter-bar filters="{{categoryFilters}}" active="{{activeCategory}}" bind:change="onCategoryChange" />
+  </view>
+
+  <!-- 招聘类型筛选 -->
+  <view class="filter-section">
+    <filter-bar filters="{{typeFilters}}" active="{{activeType}}" bind:change="onTypeChange" />
+  </view>
+
+  <!-- 结果统计 -->
+  <view class="result-count">
+    <text>共 <text class="text-primary text-bold">{{filteredJobs.length}}</text> 个职位</text>
+  </view>
+
+  <!-- 职位列表 -->
+  <view class="job-list" wx:if="{{filteredJobs.length > 0}}">
+    <job-card
+      wx:for="{{filteredJobs}}"
+      wx:key="id"
+      job="{{item}}"
+      bind:favchange="onFavChange"
+    />
+  </view>
+
+  <!-- 空状态 -->
+  <empty-state
+    wx:if="{{filteredJobs.length === 0}}"
+    icon="🔍"
+    title="没有找到匹配的职位"
+    subtitle="试试调整筛选条件或搜索关键词"
+  />
+</view>
